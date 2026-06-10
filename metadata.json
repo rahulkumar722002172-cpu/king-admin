@@ -1,0 +1,6 @@
+{
+  "name": "King Admin",
+  "description": "A premium, mobile-first Android device management dashboard to monitor multiple connected devices, track SMS logs, Check connection status, trigger commands, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
